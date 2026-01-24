@@ -1,0 +1,30 @@
+{
+  "name": "SquadRide - Ride Together, Save Together",
+  "short_name": "SquadRide",
+  "description": "Live production ride-sharing application with real-time tracking, squad management, and safety features. Deployed on Internet Computer as squadride-live.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#FF5F1F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/generated/squadride-logo-transparent.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "navigation", "social"],
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "deployment": {
+    "platform": "Internet Computer",
+    "domain": "squadride-live",
+    "version": "31.0.0",
+    "status": "live",
+    "language": "en"
+  }
+}

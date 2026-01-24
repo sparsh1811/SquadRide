@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    
+    <!-- Live Production Meta Tags -->
+    <title>SquadRide - Ride Together, Save Together</title>
+    <meta name="description" content="SquadRide is a live production ride-sharing application with real-time location tracking, squad management, pit-stop voting, and comprehensive safety features including emergency SOS. Deployed on Internet Computer." />
+    <meta name="keywords" content="ride sharing, squad riding, motorcycle groups, bike groups, safety, GPS tracking, pit stops, emergency SOS, Internet Computer, Web3" />
+    <meta name="author" content="SquadRide Team" />
+    <meta name="theme-color" content="#FF5F1F" />
+    <meta name="application-name" content="SquadRide" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SquadRide - Ride Together, Save Together" />
+    <meta property="og:description" content="Join the community of riders sharing journeys and experiences with real-time tracking, safety features, and collaborative pit-stop planning. Live on Internet Computer." />
+    <meta property="og:site_name" content="SquadRide" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="SquadRide - Ride Together, Save Together" />
+    <meta property="twitter:description" content="Join the community of riders sharing journeys and experiences with real-time tracking, safety features, and collaborative pit-stop planning. Live on Internet Computer." />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/generated/squadride-logo-transparent.dim_200x200.png" />
+    <link rel="apple-touch-icon" href="/assets/generated/squadride-logo-transparent.dim_200x200.png" />
+    
+    <!-- Mapbox GL CSS -->
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.2.0/mapbox-gl.css" rel="stylesheet" />
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://api.mapbox.com" />
+    <link rel="preconnect" href="https://api.openweathermap.org" />
+    <link rel="dns-prefetch" href="https://api.mapbox.com" />
+    <link rel="dns-prefetch" href="https://api.openweathermap.org" />
+    
+    <!-- Live Production Performance Optimizations -->
+    <link rel="modulepreload" href="/src/main.tsx" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Live Production Security Headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="geolocation=(self), camera=(), microphone=()" />
+    
+    <!-- Internet Computer Live Production Deployment -->
+    <meta name="ic:deployment" content="squadride-live" />
+    <meta name="ic:version" content="31.0.0" />
+    <meta name="ic:status" content="live" />
+    <meta name="ic:language" content="en" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Service Worker Registration for Live Production -->
+    <script>
+      if ('serviceWorker' in navigator && import.meta.env.PROD) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then(
+            (registration) => {
+              console.log('[SquadRide Live] Service Worker registered:', registration.scope);
+              console.log('[SquadRide Live] Deployment: squadride-live');
+              console.log('[SquadRide Live] Version: 31.0.0');
+              console.log('[SquadRide Live] Status: Live Production');
+            },
+            (error) => {
+              console.error('[SquadRide Live] Service Worker registration failed:', error);
+            }
+          );
+        });
+      }
+    </script>
+  </body>
+</html>
